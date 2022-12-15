@@ -4,7 +4,7 @@
 docker pull postgres
 
 2. Запуск образа PostgreSQL:
-docker run --name ___ -e POSTGRES_PASSWORD=____ -p 5432:5432 postgres
+docker run --name ___ -e POSTGRES_PASSWORD=____ -p 5433:5432 postgres
 
 * Порт — на каком порту база данных будет работать в контейнере и какой порт на хосте можно использовать для доступа к ней в форме HOST_PORT:DOCKER_PORT.
 * postgres - имя образа докера, из которого должен быть создан контейнер.
