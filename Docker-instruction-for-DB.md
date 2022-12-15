@@ -18,7 +18,7 @@
 1. Установка образа докера PgAdmin4:
 `docker pull dpage/pgadmin4`
 
-2. Запуск образ докера PgAdmin4:
+2. Запуск образа докера PgAdmin4:
 `docker run -e 'PGADMIN_DEFAULT_EMAIL=_____' -e 'PGADMIN_DEFAULT_PASSWORD=_____' -p 8080:80 --name ______ dpage/pgadmin4`
 
 * PgAdmin4 принимает две обязательные переменные среды PGADMIN_DEFAULT_EMAIL и PGADMIN_DEFAULT_PASSWORD
