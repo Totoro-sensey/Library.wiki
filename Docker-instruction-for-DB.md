@@ -1,4 +1,4 @@
-# **Инструкция для запуска PostgreSQL в Docker.**
+### **Инструкция для запуска PostgreSQL в Docker.**
 
 1. Установка Docker-образа PostgreSQL:
 docker pull postgres
@@ -13,7 +13,7 @@ docker run --name ___ -e POSTGRES_PASSWORD=____ -p 5432:5432 postgres
 docker exec -it ___(name_db_container) bash - запустит интерактивный терминал внутри контейнера
 psql -h localhost -U postgres - запустит PostgreSQL
 
-Инструкция для запуска PgAdmin4 в Docker.
+### **Инструкция для запуска PgAdmin4 в Docker.**
 
 1. Установка образа докера PgAdmin4
 docker pull dpage/pgadmin4
@@ -26,7 +26,7 @@ docker run -e 'PGADMIN_DEFAULT_EMAIL=_____' -e 'PGADMIN_DEFAULT_PASSWORD=_____' 
 
 3. Как только контейнер Docker запущен и запущен, перейти в веб-браузер и подключиться к http://localhost:8080.
 
-Подключение к базе данных PostgreSQL из PgAdmin4
+### **Подключение к базе данных PostgreSQL из PgAdmin4**
 
 1. docker inspect _____(name_db_container) - узнать IP-адрес базы данных PostgreSQL
 2. Создать новый сервер. 
