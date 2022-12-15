@@ -1,4 +1,4 @@
-Инструкция для запуска PostgreSQL в Docker.
+# **Инструкция для запуска PostgreSQL в Docker.**
 
 1. Установка Docker-образа PostgreSQL:
 docker pull postgres
