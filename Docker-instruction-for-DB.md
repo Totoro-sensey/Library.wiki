@@ -10,7 +10,7 @@ docker run --name ___ -e POSTGRES_PASSWORD=____ -p 5432:5432 postgres
 * postgres - имя образа докера, из которого должен быть создан контейнер.
 
 3. Подключиться к базе данных:
-docker exec -it ___(name) bash - запустит интерактивный терминал внутри контейнера
+docker exec -it ___(name_db_container) bash - запустит интерактивный терминал внутри контейнера
 psql -h localhost -U postgres - запустит PostgreSQL
 
 Инструкция для запуска PgAdmin4 в Docker.
